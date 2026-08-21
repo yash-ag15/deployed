@@ -1,0 +1,43 @@
+import type { User } from '@/contracts/users'
+
+export const mockUsers: User[] = [
+  {
+    id: 'user-1',
+    name: 'Aditi Raman',
+    email: 'aditi.raman@example.org',
+    image: null,
+    systemRole: 'admin',
+    cohortYear: '2024',
+    campus: 'IIT Bombay',
+    phone: '+91 98200 11223',
+    city: 'Mumbai',
+    onboardingComplete: true,
+    createdAt: '2026-01-14T09:12:00.000Z',
+  },
+  {
+    id: 'user-2',
+    name: 'Daniel Okafor',
+    email: 'daniel.okafor@example.org',
+    image: null,
+    systemRole: 'student',
+    cohortYear: '2025',
+    campus: 'VIT Pune',
+    phone: '+234 802 445 1190',
+    city: 'Pune',
+    onboardingComplete: true,
+    createdAt: '2026-02-03T14:40:00.000Z',
+  },
+  {
+    id: 'user-3',
+    name: 'Meera Krishnan',
+    email: 'meera.krishnan@example.org',
+    image: null,
+    systemRole: 'mentor',
+    cohortYear: '',
+    campus: '',
+    phone: '+91 90040 55321',
+    city: 'Chennai',
+    onboardingComplete: true,
+    createdAt: '2026-02-19T07:05:00.000Z',
+  },
+]
